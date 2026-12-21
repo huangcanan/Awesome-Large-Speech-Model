@@ -131,6 +131,7 @@ A repository used to organize content related to Large Speech(Audio) Model, incl
 - **AudioCaps: Generating Captions for Audios in The Wild** , 2019 , ACL [[paper](https://aclanthology.org/N19-1011.pdf)] [[demo](https://audiocaps.github.io/)]
 
 ### Benchmark<a id="paper9"></a>
+- **AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?** , 2026 , arXiv [[paper](https://arxiv.org/abs/2612.30293)] [[data](https://huggingface.co/datasets/sungguk/aicc-bench)] [[demo](https://sunggukcha.github.io/aicc-bench/)]
 - **MMAU: A Massive Multi-Task Audio Understanding and Reasoning Benchmark** , 2024 , arXiv [[paper](https://arxiv.org/pdf/2410.19168)] [[github](https://github.com/Sakshi113/MMAU)] [[demo](https://sakshi113.github.io/mmau_homepage/)]
 - **AIR-Bench: Benchmarking Large Audio-Language Models via Generative Comprehension** , 2024 , ACL [[paper](https://aclanthology.org/2024.acl-long.109.pdf)] [[github](https://github.com/OFA-Sys/AIR-Bench)]
 - **SD-Eval: A Benchmark Dataset for Spoken Dialogue Understanding Beyond Words** , 2024 , arXiv [[paper](https://arxiv.org/pdf/2406.13340)] [[github](https://github.com/amphionspace/SD-Eval)]
