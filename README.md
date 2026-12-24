@@ -245,6 +245,7 @@ Only common benchmarks and large-scale training datasets are listed here.
 - **RTC**: Real-time communication (RTC) is a real-time communication technology that allows the exchange of audio, video, or data between computers or other devices. You can find some demos in the [github](https://github.com/webrtc)  open-sourced by google. And many companies are also provide RTC PaaS survices.
 - **edge-tts**: edge-tts is a Python module that allows you to use Microsoft Edge's online text-to-speech service from within your Python code or using the provided edge-tts or edge-playback command. [[github](https://github.com/rany2/edge-tts)]
 - **fish-speech**: Input a 10 to 30-second vocal sample to generate high-quality TTS output. [[github](https://github.com/fishaudio/fish-speech)]
+- **Voice-Agent Benchmark Landscape**: Source-audited MIT/CC0 catalog and CLI mapping 16 public voice-agent, ASR, diarization, full-duplex, and spoken tool-use benchmarks (Zenodo DOI `10.5281/zenodo.25570051`). [[github](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape)] [[demo](https://sophon-llc.github.io/voice-agent-benchmark-landscape/)]
 
 ## Applications<a id="application"></a>
 - **GPT-4o** [[link](https://openai.com/index/hello-gpt-4o/)]
@@ -255,3 +256,5 @@ Only common benchmarks and large-scale training datasets are listed here.
 - **Google Illuminate** [[link](https://illuminate.google.com/home?pli=1)]
 - **ElevenLabs** [[link](https://elevenlabs.io/)]
 - **voicetoinstrument.com** [[link](https://voicetoinstrument.com)] — Convert voice to instrumental tracks using AI
+- **Cue by Sophon** [[link](https://heycue.io/)] — Cross-platform (macOS / Windows) real-time AI meeting assistant with on-device Gemma speech recognition and live notes (featured in Google DeepMind Gemmaverse)
+- **PDF AI: Podcast, Notes & Visual Digest** [[link](https://sophoninc.com/pdf-ai)] — Turns PDFs, notes, and slides into two-host AI audio podcasts, mind maps, and interactive Q&A (iOS & Android)
