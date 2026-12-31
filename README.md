@@ -246,6 +246,7 @@ Only common benchmarks and large-scale training datasets are listed here.
 - **edge-tts**: edge-tts is a Python module that allows you to use Microsoft Edge's online text-to-speech service from within your Python code or using the provided edge-tts or edge-playback command. [[github](https://github.com/rany2/edge-tts)]
 - **fish-speech**: Input a 10 to 30-second vocal sample to generate high-quality TTS output. [[github](https://github.com/fishaudio/fish-speech)]
 - **Voice-Agent Benchmark Landscape**: Source-audited MIT/CC0 catalog and CLI mapping 16 public voice-agent, ASR, diarization, full-duplex, and spoken tool-use benchmarks (Zenodo DOI `10.5281/zenodo.25570051`). [[github](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape)] [[demo](https://sophon-llc.github.io/voice-agent-benchmark-landscape/)]
+- **Arcmira Speech-to-Speech & RVQ Interactive Labs**: Free browser labs comparing cascaded ASR-LLM-TTS vs native speech-to-speech latency and auditioning EnCodec/Mimi/SNAC RVQ audio tokenizers. [[speech-to-speech](https://arcmira.com/speech-glossary/spoken-nlp/speech-to-speech)] [[rvq-lab](https://arcmira.com/speech-glossary/asr/audio-tokenization-rvq)]
 
 ## Applications<a id="application"></a>
 - **GPT-4o** [[link](https://openai.com/index/hello-gpt-4o/)]
